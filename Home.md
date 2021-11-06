@@ -1,6 +1,6 @@
 # Installation
-### **Read all the steps carefully, otherwise the setup of this plugin might fail!! I know this is a lot of text, but if you want it to be proper configured, take some time and go trough this all.**
-### **I recommend reading all this once before you actually made these change to the configs.**
+**Read all the steps carefully, otherwise the setup of this plugin might fail!! I know this is a lot of text, but if you want it to be proper configured, take some time and go trough this all.**
+**I recommend reading all this once before you actually made these change to the configs.**
 
 _**Note: With `config.yml`, it is always meant the config form the PowerBoard plugin.**_
 
