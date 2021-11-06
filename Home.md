@@ -8,7 +8,7 @@ _**Note: You don't need to do the optional steps, however you will need to disab
 
 _**Note: If there are some errors, carefully check if there are any spaces that don't belong there. Compare it with the other lines. If there is only one space too much it will no longer work. This mainly happens if you copy-paste something.**_
 
-_**Note: English is not my native language. There are probably a few typing/grammar issues. Feel free correct these and create a pull request.**_
+_**Note: English is not my native language. There are probably a few typing/grammar issues. Sadly it isn't possible to make pull requests on wiki pages. So just write me over discord and i'll correct it.**_
 
 # Setup
 
