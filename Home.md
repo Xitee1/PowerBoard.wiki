@@ -56,12 +56,9 @@ _Note: The ranks are sorted in the tablist like in the `config.yml`. For example
 _Note: The ranks are sorted in the tablist like in the `config.yml`. For example if the owner rank is on top in the `config.yml` it will also be on top in the tablist._
 
 # Scoreboard (optional)
-Go to `/plugins/PowerBoard/scoreboards`.
-There is a `readme.txt` file and the default scoreboard.
-In the `readme.txt` is explained how to setup multiple scoreboards.
-You don't need to setup multiple scoreboards. But you can.
-You can set the "default" scoreboard in the `config.yml`. This scoreboard will be applied if a player joins the server, ignoring the conditions.
-To configure a scoreboard itself, go into the scoreboard file. There is everything explained.
+The scoreboards are located in `/plugins/PowerBoard/scoreboards`.
+There is already one default scoreboard. You can edit it as you want. How you can configure it is explained in the header of the scoreboard.yml file.
+If you want, you can also use multiple scoreboards. How this works is explained [here](https://github.com/Xitee1/PowerBoard/wiki/Create-and-use-multiple-scoreboards).
 
 # Tablist (optional)
 1. Go to `/plugins/PowerBoard/`
