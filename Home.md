@@ -8,7 +8,7 @@ _**Note: You don't need to do the optional steps, however you will need to disab
 
 _**Note: If there are some errors, carefully check if there are any spaces that don't belong there. Compare it with the other lines. If there is only one space too much it will no longer work. This mainly happens if you copy-paste something.**_
 
-_**Note: English is not my native language. There are probably a few typing/grammar issues. Sadly it isn't possible to make pull requests on wiki pages. So just write me over discord and i'll correct it.**_
+_**Note: English is not my native language. There are probably a few typing/grammar issues. Sadly it isn't possible to make pull requests on wiki pages. So just write me over discord and I'll correct it.**_
 
 # Setup
 
@@ -18,6 +18,14 @@ _**Note: English is not my native language. There are probably a few typing/gram
 4. Go to the new generated "PowerBoard"-folder in your plugin directory (Path: `/plugins/PowerBoard`).
 5. Now you should begin with the config.yml. To open it, it is recommended to use Notepad++ instead of the Windows editor. Download Notepad++ from here, the official site: [Download](https://notepad-plus-plus.org/downloads/)
 6. Now, adapt the `config.yml` to your server. Every setting is explained directly in the config.
+
+# Commands
+- `/pb info` - Shows all infos about the plugin. (Permission: none)
+- `/pb reload` or `/pb rl` - Reload all configs. (Permission: scoreboard.reload)
+- `/pb update` - Download the newest version. (Permission: scoreboard.update)
+- `/pb debug` - Toggle the debug. (Permission: scoreboard.debug)
+
+Important: I will soon change the "scoreboard." permission to "powerboard."
 
 # Configure the ranks (optional)
 1. Open the `config.yml`.
