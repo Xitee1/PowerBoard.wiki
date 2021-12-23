@@ -1,0 +1,1 @@
+The default configuration can be found [here](https://github.com/Xitee1/PowerBoard/tree/wiki/PowerBoard).
