@@ -1,4 +1,3 @@
-# Developer-API
 What you can do with the API:
 - Set a custom scoreboard
 - Set a whole scoreboard or just update one score
