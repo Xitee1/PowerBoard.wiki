@@ -39,11 +39,13 @@ You only need to setup one of these! So select LuckPerms, PermisionsEx or none (
 Choose which one you want to use - LuckPerms with API (recommended) or without API:
 
 ### Setup LuckPerms with API
+_Tip: Use the LuckPerms Web-Editor. Type "/lp editor" on your server or console_
 
 - Enable the luckperms-api in the `config.yml`.
 - Now create a group for every rank in LuckPerms. The group needs the following details to work: Group name; Weight; Display name; Prefix
 - Set the correct weight: For example if you have 10 ranks the owner rank needs to have a weight of 10 and the player rank a weight of 1.
 The weight should not be higher than the amount of ranks. The rank with the highest weight is the highest in the tablist.
+
 _Note: If you enabled the API, all ranks that you have configured in the `config.yml` will no longer be used. The plugin now uses the rank infos from LuckPerms._
 
 ### Setup LuckPerms without API
