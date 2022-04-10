@@ -11,11 +11,15 @@
 CustomPlaceholders ph = new CustomPlaceholders() {
     @Override
     public String replace(Player p, String s) {
- 
-        if(s.contains("%my_placeholder%")) // Check if placeholder is in string
+        if(s.contains("%my_placeholder%")) { // Check if placeholder is in string to prevent unnecessary code executions
+           // In here you can put any code that is necessary for the replacement
+
             s = s.replace("%my_placeholder%", "It works!"); // Replace the placeholder
- 
-        return s; // Return the modified string
+        }
+
+        // Here you can add as many placeholders as you like
+
+        return s; // Return the string with replaced placeholders
     }
 };
 PowerBoardAPI.registerCustomPlaceholders(ph);
