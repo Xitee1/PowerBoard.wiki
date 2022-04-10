@@ -1,16 +1,13 @@
-What you can do with the API:
-- Set a custom scoreboard
-- Set a whole scoreboard or just update one score
+### Things you can do with the API:
 - Create custom placeholders
-- Set a custom prefix/suffix
+- Update a score or set your own scoreboard
+- Set a custom prefix/suffix (coming soon)
+- Set a custom tablist (planned)
 
-**Warning: Some things of the API will be updated soon.**
+**Don't forget to put "PowerBoard" as depend or softdepend.**
 
-Don't forget to put "PowerBoard" as depend or softdepend
-
-## Placeholders
+## Custom Placeholders
 ```java
-// Create custom placeholders
 CustomPlaceholders ph = new CustomPlaceholders() {
     @Override
     public String replace(Player p, String s) {
@@ -23,28 +20,45 @@ CustomPlaceholders ph = new CustomPlaceholders() {
 };
 PowerBoardAPI.registerCustomPlaceholders(ph);
 ```
-## Scoreboard
+## Scoreboard API
+You can set or remove the scoreboard
 ```java
-// set / remove the scoreboard for a specified player
 PowerBoardAPI.setScoreboard(p);
 PowerBoardAPI.removeScoreboard(p);
 ```
+<br><br>
+If you want to update a single line, use this.
+Set the boolean to true if you have placeholders in the string.
 ```java
-// Set a whole custom Scoreboard
-// You have to disable the scoreboard in the config.yml!
+// Change the text of the score with the ID 2 to "Hello World"
+PowerBoardAPI.setScoreboardScore(p, "Hello World", 2, false);
+```
+<br><br>
+If you want to set your own scoreboard without the provided config files, use this.
+You have to disable the scoreboard in the `config.yml` to use this!
 
-PowerBoardAPI.setScoreboard(p); // Set the scoreboard for the player
-PowerBoardAPI.setScoreboardTitle(p, title, false); // The boolean indicates if the placeholders should be replaced or not
+Set the boolean to true if you have placeholders in the string.
+```java
+// Register the player's scoreboard. You only need this if you want to set a new scoreboard or overwrite an existing one.
+PowerBoardAPI.setScoreboard(p);
 
-// You can set up to 14 scores. If you set more, not all of them will show up!
+// Set the title
+PowerBoardAPI.setScoreboardTitle(p, "This is the title", false);
+
+
+// You can either set all scores at once with an array or all individually.
+// You can set up to 14 scores. If you set more, not all of them will show up beacuse it is limited by MC!
+
+// With array
 ArrayList<String> scores = new ArrayList<>();
 scores.add("Score 1");
 scores.add("Score 2");
 scores.add("Score 3");
-PowerBoardAPI.setScoreboardScores(p, scores, false); // The boolean indicates if the placeholders should be replaced or not
+PowerBoardAPI.setScoreboardScores(p, scores, false);
 
-// Update a single score
-PowerBoardAPI.setScoreboardScore(p, "Score 3 Updated", 2, false); // The score with the text "Score 3" has now been changed to "Score 3 Updated"
+// Individually
+PowerBoardAPI.setScoreboardScore(p, "Hello World", 1, false);
+
 ```
 ## Ranks
 Coming soon
