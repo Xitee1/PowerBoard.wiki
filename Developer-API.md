@@ -1,6 +1,6 @@
 ### Things you can do with the API:
 - Create custom placeholders
-- Update a score or set your own scoreboard
+- Create custom scoreboards or update existing ones
 - Set a custom prefix/suffix (coming soon)
 - Set a custom tablist (planned)
 
@@ -24,7 +24,7 @@ CustomPlaceholders ph = new CustomPlaceholders() {
 };
 PowerBoardAPI.registerCustomPlaceholders(ph);
 ```
-## Scoreboard API
+## Create custom scoreboards or update existing ones
 #### Set or remove the scoreboard
 Set the boolean to false if you want to use a PowerBoard scoreboard (a scoreboard that is configured in the PB config). This can be useful if you don't want that everyone gets a scoreboard when he joins. But for this you also have to disable the scoreboard in PB's config.yml. If it is disabled in the config.yml no player gets a scoreboard clearly. But you can then use this API to give a specific player a scoreboard which is configured in PB.
 
@@ -35,6 +35,7 @@ PowerBoardAPI.setScoreboard(p, true/false);
 PowerBoardAPI.removeScoreboard(p);
 ```
 <br><br>
+
 #### Set or update a single scoreboard line
 Set the boolean to true if you have placeholders in the string.<br>
 This can also be used to update a line. Works with scoreboards from PB itself too (the ones that are configured in PB's folder).
@@ -44,6 +45,7 @@ PowerBoardAPI.setScoreboardScore(p, "Hello World", 2, false);
 ```
 <br><br>
 
+#### Set or update all scores at once
 You can also set all scores at once, which I recommend if you want to set a custom scoreboard.<br>
 Better use the above method (a single line) only if you want to update a line, set a custom score value (the red number) or if it is better in your use-case.
 
