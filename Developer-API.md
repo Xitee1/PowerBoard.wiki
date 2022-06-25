@@ -26,7 +26,6 @@ PowerBoardAPI.registerCustomPlaceholders(ph);
 ```
 ## Scoreboard API
 #### Set or remove the scoreboard
-
 Set the boolean to false if you want to use a PowerBoard scoreboard (a scoreboard that is configured in the PB config). This can be useful if you don't want that everyone gets a scoreboard when he joins. But for this you also have to disable the scoreboard in PB's config.yml. If it is disabled in the config.yml no player gets a scoreboard clearly. But you can then use this API to give a specific player a scoreboard which is configured in PB.
 
 If you want a completely custom scoreboard (which is only set and changed trough the API), set it to true. Then the scoreboards from PB won't be applied. You have to set it yourself with the setTitle and setScore methods.
@@ -36,39 +35,27 @@ PowerBoardAPI.setScoreboard(p, true/false);
 PowerBoardAPI.removeScoreboard(p);
 ```
 <br><br>
-If you want to update a single line, use this.
-Set the boolean to true if you have placeholders in the string.
+#### Set or update a single scoreboard line
+Set the boolean to true if you have placeholders in the string.<br>
+This can also be used to update a line. Works with scoreboards from PB itself too (the ones that are configured in PB's folder).
 ```java
-// Change the text of the score with the ID 2 to "Hello World"
+// Change the text of the score with the ID (red number) 2 to "Hello World"
 PowerBoardAPI.setScoreboardScore(p, "Hello World", 2, false);
 ```
 <br><br>
-If you want to set your own scoreboard without the provided config files, use this.
-You have to disable the scoreboard in the `config.yml` to use this!
 
-Set the boolean to true if you have placeholders in the string.
+You can also set all scores at once, which I recommend if you want to set a custom scoreboard.<br>
+Better use the above method (a single line) only if you want to update a line, set a custom score value (the red number) or if it is better in your use-case.
+
+Set the boolean to true if you have placeholders from PAPI or PB in the string.
 ```java
-// Register the player's scoreboard. You only need this if you want to set a new scoreboard or overwrite an existing one.
-PowerBoardAPI.setScoreboard(p);
-
-// Set the title
-PowerBoardAPI.setScoreboardTitle(p, "This is the title", false);
-
-
-// You can either set all scores at once with an array or all individually.
-// You can set up to 14 scores. If you set more, not all of them will show up beacuse it is limited by MC!
-
-// With array
 ArrayList<String> scores = new ArrayList<>();
 scores.add("Score 1");
 scores.add("Score 2");
 scores.add("Score 3");
 PowerBoardAPI.setScoreboardScores(p, scores, false);
-
-// Individually
-PowerBoardAPI.setScoreboardScore(p, "Hello World", 1, false);
-
 ```
+
 ## Ranks
 Coming soon
 
