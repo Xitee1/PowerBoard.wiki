@@ -6,7 +6,9 @@
 
 **Don't forget to put "PowerBoard" as depend or softdepend.**
 
-## Custom Placeholders
+**Warning: This API won't work as described with the current and latest version! Please wait until is v3.5.11 is released since there were a few changes again!**
+
+## Create custom Placeholders
 ```java
 CustomPlaceholders ph = new CustomPlaceholders() {
     @Override
