@@ -32,8 +32,12 @@ Set the boolean to false if you want to use a PowerBoard scoreboard (a scoreboar
 
 If you want a completely custom scoreboard (which is only set and changed trough the API), set it to true. Then the scoreboards from PB won't be applied. You have to set it yourself with the setTitle and setScore methods.
 
+If you have set the boolean to true, set the scoreboardName to null.
+If you have set the boolean to false and want to use the PB config as normal with conditions and etc., set the scoreboardName to null.
+If you have set the boolean to false but want to set a specific scoreboard (configured in PB), set scoreboardName to the name of the scoreboard (without .yml)
+
 ```java
-PowerBoardAPI.setScoreboard(p, true/false);
+PowerBoardAPI.setScoreboard(p, true/false, scoreboardName);
 PowerBoardAPI.removeScoreboard(p);
 ```
 <br><br>
