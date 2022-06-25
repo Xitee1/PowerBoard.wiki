@@ -25,7 +25,8 @@ CustomPlaceholders ph = new CustomPlaceholders() {
 PowerBoardAPI.registerCustomPlaceholders(ph);
 ```
 ## Scoreboard API
-Set or remove the scoreboard.
+### Set or remove the scoreboard.
+
 Set the boolean to false if you want to use a PowerBoard scoreboard (a scoreboard that is configured in the PB config). This can be useful if you don't want that everyone gets a scoreboard when he joins. But for this you also have to disable the scoreboard in PB's config.yml. If it is disabled in the config.yml no player gets a scoreboard clearly. But you can then use this API to give a specific player a scoreboard which is configured in PB.
 
 If you want a completely custom scoreboard (which is only set and changed trough the API), set it to true. Then the scoreboards from PB won't be applied. You have to set it yourself with the setTitle and setScore methods.
