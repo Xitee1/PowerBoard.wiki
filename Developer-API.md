@@ -38,6 +38,15 @@ PowerBoardAPI.removeScoreboard(p);
 ```
 <br><br>
 
+#### Set or update the title
+Set the boolean to true if you have placeholders in the string.<br>
+Works with scoreboards from PB itself too (the ones that are configured in PB's folder).
+```java
+PowerBoardAPI.setScoreboardTitle(p, title, usePlaceholders) {
+```
+
+<br><br>
+
 #### Set or update a single scoreboard line
 Set the boolean to true if you have placeholders in the string.<br>
 This can also be used to update a line. Works with scoreboards from PB itself too (the ones that are configured in PB's folder).
