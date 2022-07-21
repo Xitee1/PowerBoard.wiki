@@ -75,6 +75,8 @@ PowerBoardAPI.setScoreboardScores(p, scores, false);
 
 ## Ranks
 Coming soon
+Update:
+It isn't fully integrated yet, but the listener is working. I will post the documentation in the coming days.
 
 ## Tablist
 Planned, can take a while
