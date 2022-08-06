@@ -74,9 +74,28 @@ PowerBoardAPI.setScoreboardScores(p, scores, false);
 ```
 
 ## Ranks
-Coming soon
-Update:
-It isn't fully integrated yet, but the listener is working. I will post the documentation in the coming days.
+It isn't fully integrated yet, but the listener is working.
+
+You have to set the permission system in the config.yml to "API" to set custom Ranks.
+I'm currently not sure, but it should be possible to still use your permission system (for Example LuckPerms) and change for example the chat prefix with the #setChatPrefix() function.
+
+Example for the listener:
+```java
+@EventHandler
+public void onRankEvent(TeamSetEvent e) {
+	Player p = e.getPlayer();
+	if(p.getName().equals("Xitecraft")) {
+		e.setChatPrefix("Xitee: "); // Chat -> "Xitee: Hello"
+		e.setNameColor(ChatColor.BLUE); // The color of the player's name in the tablist
+		e.setPrefix(ChatColor.RED+"[OWNER]");
+		e.setSuffix(ChatColor.AQUA+"[SUFFIX]");
+		e.setRankDisplayName("Owner's Displayname"); // This will be displayed if you use the placeholder %player_rank% somewhere.
+		e.setPlayerListName("HEY"); // <-- This is optional. If you set a player list name, you can have colored names in the tablist and no char limit.
+		e.setWeight(999); // The weight of the rank. This is used to sort the players in the tab. Higher number = higher place in tab
+	}
+}
+```
+
 
 ## Tablist
 Planned, can take a while
