@@ -4,4 +4,4 @@
 3. Open the copied file and go to the bottom. There you can configurate the conditions to apply the scoreboard.
 4. The scoreboard you've set as default will always be applied to a player when he joins the server. All other scoreboards if the conditions do match.
 
-[Klick here to see, how the conditions work](https://github.com/Xitee1/PowerBoard/wiki/Conditions)
+[Click here to see, how the conditions work](https://github.com/Xitee1/PowerBoard/wiki/Conditions)
