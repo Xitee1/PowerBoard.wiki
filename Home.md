@@ -43,7 +43,7 @@ _Tip: Use the LuckPerms Web-Editor. Type "/lp editor" on your server or console 
 
 1. Enable 'luckperms-api' in your `config.yml`.
 2. Create a group for every rank in LuckPerms. The group needs the following details to work: Group name; Weight; Display name; Prefix
-3. Set the correct weight: The group with the highest weight will be the heighest listed in the tablist. _Note: The weight cannot be heigher than 999_ 
+3. Set the correct weight: The group with the highest weight will be the heighest listed in the tablist. _Note: The weight cannot be heigher than 9999_ 
 
     <details>
         <summary><h4>Example</h4></summary>
