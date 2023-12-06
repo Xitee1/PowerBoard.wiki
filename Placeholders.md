@@ -24,8 +24,10 @@ You can also use all the placeholders available in [PlaceholderAPI](https://gith
 All placeholders from PlaceholderAPI!
 
 PowerBoard also provides some placeholders to PAPI, so you can use them with other plugins:
-- %powerboard_prefix%
-- %powerboard_suffix%
-- %powerboard_chat_prefix%
-- %powerboard_display_name%
-- %powerboard_tps%
+| Placeholder             | Description                     |
+|-------------------------|---------------------------------|
+| powerboard_prefix       | Shows the player's prefix       |
+| powerboard_suffix       | Shows the player's suffix       |
+| powerboard_chat_prefix  | Shows the player's chat prefix  |
+| powerboard_display_name | Shows the player's display name |
+| powerboard_tps          | Shows the server TPS            |
