@@ -1,25 +1,25 @@
-# This site explains everything you need to know and how to set up PowerBoard correctly
+# PowerBoard install & setup
 **Read all the steps carefully, otherwise the setup of this plugin might fail!! I know this is a lot of text, but if you want it to be proper configured, take some time and go trough this all.**
 **I recommend reading all this once before you actually make changes**
 
-_**Note: With `config.yml`, it is always meant the config from the PowerBoard plugin.**_
+_Note: With `config.yml`, it is always meant the config from the PowerBoard plugin._
 
-_**Note: You don't need to do the optional steps, however you will need to disable the module that you skip in the `config.yml`.**_
+_Note: You don't need to do the optional steps, however you will need to disable the module that you skip in the `config.yml`._
 
-_**Note: If there are some errors, carefully check if there are any spaces that don't belong there. Compare it with the other lines. If there is only one space too much it will no longer work. This mainly happens if you copy-paste something.**_
+_Note: If there are some errors, carefully check if there are any spaces that don't belong there. Compare it with the other lines. If there is only one space too much it will no longer work._
 
-_**Note: English is not my native language. There are probably a few typing/grammar issues. Sadly it isn't possible to make pull requests on wiki pages. So just write me in Discord or create an issue here on github and I'll correct it.**_
+_Note: English is not my native language. There are probably a few typing/grammar issues. Sadly it isn't possible to make pull requests on wiki pages. So just write me in Discord or create an issue here on GitHub and I'll correct it._
 
-Wiki last updated: 03-19-2022 or v3.5.7
+Wiki last updated: 09-12-2023 or v3.5.7
 
 # Installation
 
-1. Download the plugin (It is recommended to download it from SpigotMC or GitHub).
-2. Upload the `PowerBoard.jar` to your Server (into the `plugins` folder). If there is no plugin folder in the root directory of your server, you have no server software that supports this plugin. It is recommended to use Spigot or PaperSpigot.
-3. Restart your Server. To verify that the plugin works type the command `/plugins`.
-4. Go to the newly generated "PowerBoard"-folder in your plugin directory (Path: `/plugins/PowerBoard`).
-5. Now you should begin with the config.yml. To open it, it is recommended to use Notepad++ instead of the Windows editor. Download Notepad++ from here, the official site: [Download](https://notepad-plus-plus.org/downloads/)
-6. Now, adapt the `config.yml` to your server. Every setting is explained directly in the config.
+1. [Download](https://github.com/Xitee1/PowerBoard/releases/latest/download/PowerBoard.jar) the plugin.
+2. Put the `PowerBoard.jar` into the `plugins` folder in your server. If there is no plugin folder in the root directory of your server, you have no server software that supports this plugin. Please use Spigot, PaperSpigot or similar.
+3. Restart your Server. To verify that the plugin is installed successfully type the command `/plugins` and look for `PowerBoard`.
+4. Navigate to the directory `/plugins/PowerBoard` on your server.
+5. Open the `config.yml` file in a proper file editor (NOT Windows Editor!). On Windows I recommend [Notepad++](https://notepad-plus-plus.org/downloads/) as text editor.
+6. Adapt the `config.yml` to your server. Every setting is explained directly in the config.
 
 # Commands
 - `/pb info` - Shows all infos about the plugin. (Permission: none)
@@ -30,8 +30,7 @@ Wiki last updated: 03-19-2022 or v3.5.7
 # Configure the ranks (optional)
 1. Open the `config.yml`.
 2. Go to the section "ranks".
-3. First you should select your permission system. Set the permission system that is running on your server. If you have no permission system and want to use ranks, install one.
-LuckPerms is a good one.
+3. Select your permission system. If you have no permission system install one like [LuckPerms](https://luckperms.net/) or you will not be able to use ranks.
 
 _Note: You only need to setup one of these! So select LuckPerms, API or none (none = any other perm system)_
 
@@ -94,6 +93,6 @@ If you want, you can also use multiple scoreboards. How this works is explained 
 3. Here you can configure the tablist and there is everything explained you need to know.
 
 <br><br><br>
-# And this is it!!
+# And this is it!
 Just restart your server to apply all these things.
-Please don't reload, it can cause bugs and slow down your server.
+Please don't use `/reload` or `/rl`, it can cause bugs and slow down your server.
