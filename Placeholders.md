@@ -20,8 +20,7 @@
 | %player_money%                                 | Shows the Money from the player (Vault is required) |
 | %player_ping%                                  | Shows the player's ping                             |
 ### PlaceholderAPI
-You can also use all the placeholders available in [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI)!
-All placeholders from PlaceholderAPI!
+You can also use all the placeholders available from [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI)!
 
 PowerBoard also provides some placeholders to PAPI, so you can use them with other plugins:
 | Placeholder               | Description                     |
