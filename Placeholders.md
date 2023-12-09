@@ -1,4 +1,3 @@
-# Supported Placeholders
 ### Provided by PowerBoard
 
 | Placeholder                                    | Description                                         |
