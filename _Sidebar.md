@@ -1,5 +1,5 @@
 # Overview
-### [Home](https://github.com/Xitee1/PowerBoard/wiki)
+### [Setup](https://github.com/Xitee1/PowerBoard/wiki)
 ### [Placeholders](https://github.com/Xitee1/PowerBoard/wiki/Placeholders)
 
 # Advanced
