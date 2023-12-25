@@ -1,0 +1,2 @@
+### The player xy has no Rank! Make sure that he has the correct permissions.
+It is exactly that what the error message says. The player has no rank, so you have to give him one. You should set a default rank to solve this problem for new players. Every permission system should have a default group. You can give this group the permission for the rank.
