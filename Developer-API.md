@@ -12,7 +12,7 @@
 ```java
 CustomPlaceholders ph = new CustomPlaceholders() {
     @Override
-    public String replace(Player p, String s) {
+    public @NotNull String replace(Player p, String s) {
         if(s.contains("%my_placeholder%")) { // Check if placeholder is in string to prevent unnecessary code executions
            // In here you can put any code that is necessary for the replacement
 
